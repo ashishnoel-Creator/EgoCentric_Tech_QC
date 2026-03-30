@@ -1,33 +1,37 @@
-# Secrets
+# Credentials (NEVER commit)
 token.json
 Client Secret.json
-*.json
-!config.template.json
-!package.json
+*.json.bak
 
-# Temp files
+# Temp processing files
 temp_video/
-!temp_video/.gitkeep
 downloads_temp/
 __pycache__/
 *.pyc
-.DS_Store
 
-# Progress tracking (regenerated on run)
+# Progress tracking (regenerated on each run)
 pipeline_progress.json
 qc_progress.json
 progress.txt
 
-# Large files
+# Large binary models (download via setup_models.sh)
+models/*.task
+models/*.tflite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sample/test videos
+Samples/
 *.mp4
 *.mov
 *.avi
-*.xlsx
 
 # IDE
 .vscode/
 .idea/
 
-# MediaPipe models (large, re-downloadable)
-models/*.task
-models/*.tflite
+# Data files
+*.xlsx
+*.csv
